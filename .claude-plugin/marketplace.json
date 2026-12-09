@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "hire-your-ai-team",
+  "description": "Your business. Your life. Your team. Seven AI roles in one install.",
+  "owner": {
+    "name": "Khadaura Roshan"
+  },
+  "plugins": [
+    {
+      "name": "hire-your-ai-team",
+      "description": "A starter team of seven AI roles with plain job titles, clear never-does rules and one daily one-page board. Drafts only, your yes first.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
